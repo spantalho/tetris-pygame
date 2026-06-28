@@ -1,0 +1,9 @@
+altgraph==0.17.5
+filelock==3.29.4
+freeze-core==0.6.1
+packaging==26.2
+patchelf==0.17.2.4
+pygame-ce==2.5.7
+pyinstaller==6.21.0
+pyinstaller-hooks-contrib==2026.6
+setuptools==82.0.1
