@@ -34,7 +34,7 @@ python main.py
 
 All sounds and music used in this game were created by [Hat Tap](https://hat-tap.itch.io/).
 
-# Licença
+# License
 
 This project is distributed under the GNU General Public License v3.0 (GPL-3.0).
 You can freely use, modify, and distribute it, as long as you keep the same license.
